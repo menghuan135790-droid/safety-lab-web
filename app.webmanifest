@@ -1,0 +1,26 @@
+{
+  "name": "SafetyLab · AI Safety 入门",
+  "short_name": "SafetyLab",
+  "description": "通过案例、互动实验和测验学习 AI 安全。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "id": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f8f9fc",
+  "background_color": "#f8f9fc",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
